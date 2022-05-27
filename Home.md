@@ -1,6 +1,7 @@
 Welcome to the NPG_projekt_BlackJack wiki!
 
 **Spotkanie 27.05 , 15:00 - Discord**
+
 Opracowanie dokładnego wyglądu programu. Stworzenie nagłówków funkcji ,które będą potrzebne do podstawowego działania gry.
 
 Przydzielenie zadań na weekend: 
