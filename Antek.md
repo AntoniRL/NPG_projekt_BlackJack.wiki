@@ -1,0 +1,1 @@
+Tutaj będzie to co zrobiłem
