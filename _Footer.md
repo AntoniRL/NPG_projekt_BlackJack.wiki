@@ -1,3 +1,0 @@
-Funkcja pulpit
-
-hahaha
