@@ -1,13 +1,9 @@
 Welcome to the NPG_projekt_BlackJack wiki!
 
 **Spotkanie 27.05 , 15:00 - Discord**
+Opracowanie dokładnego wyglądu programu. Stworzenie nagłówków funkcji ,które będą potrzebne do podstawowego działania gry.
 
-  Opracowanie dokładnego wyglądu programu. Stworzenie nagłówków funkcji ,które będą potrzebne do podstawowego działania gry.
-
-  Przydzielenie zadań na weekend:
-   * funkcja hit - Patryk Jaworski
-   * funkcja total - Patryk Jaworski
-   * funkcja play_again - Patryk Kamiński
+Przydzielenie zadań na weekend: * funkcja hit - Patryk Jaworski * funkcja total - Patryk Jaworski * funkcja play_again - Patryk Kamiński
 
   Ustalenia:
   * Scrum master na okres: 27.05-01.06 - Wiktor Klaszczyk
