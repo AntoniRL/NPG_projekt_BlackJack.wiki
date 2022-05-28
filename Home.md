@@ -7,7 +7,7 @@ Czas do następnego spotkania na pomysł na poszczególne funkcje i funkcjonalno
 
 Ustalenia:
 * Scrum master na okres: 19.05 - 27.05 - Antoni Radomiński-Lasek
-* Kolejne spotkanie umówione na poniedziałek 27.05 godz. 15:00 na platformie Discord
+* Kolejne spotkanie umówione na czwartek 27.05 godz. 15:00 na platformie Discord
 
 ## **Spotkanie 27.05 , 15:00 - Discord**
 
