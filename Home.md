@@ -18,6 +18,7 @@ Przydzielenie zadań na weekend:
 * funkcja total - Patryk Jaworski 
 * funkcja play_again - Patryk Kamiński
 * plik puplit funkcja start_pulpit - Antoni Radomiński-Lasek
+* menu gracza - Marek Karbowniczyn
 
 Ustalenia:
 * Scrum master na okres: 27.05-01.06 - Wiktor Klaszczyk
