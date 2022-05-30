@@ -1,2 +1,2 @@
-28.05 - zaimplementowanie funkcji clear\n
+28.05 - zaimplementowanie funkcji clear
 29.05 - zaimplementowanie funkcji print_table
