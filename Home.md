@@ -18,7 +18,7 @@ Przydzielenie zadań na weekend:
 * funkcja total - Patryk Jaworski 
 * funkcja play_again - Patryk Kamiński
 * plik puplit funkcja start_pulpit - Antoni Radomiński-Lasek
-* menu gracza - Marek Karbowniczyn
+* funckcja blackjack, score - Marek Karbowniczyn
 * funkcja clear - Patryk Kamiński
 * poprawienie funkcjonalność szkieletu game - Wiktor Klaszczyk
 
