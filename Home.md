@@ -19,6 +19,8 @@ Przydzielenie zadań na weekend:
 * funkcja play_again - Patryk Kamiński
 * plik puplit funkcja start_pulpit - Antoni Radomiński-Lasek
 * menu gracza - Marek Karbowniczyn
+* funkcja clear - Patryk Kamiński
+* poprawienie funkcjonalność szkieletu game - Wiktor Klaszczyk
 
 Ustalenia:
 * Scrum master na okres: 27.05-01.06 - Wiktor Klaszczyk
