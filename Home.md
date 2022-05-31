@@ -28,8 +28,8 @@ Ustalenia:
 
 ## **Spotkanie 30.05 , 20:00 - Discord**
 
-Przydzielenie zadań na weekend:
-* 
+Przydzielenie zadań:
+* Pulpit zakończenia gry - Antoni Radomiński-Lasek
 
 Ustalenia:
 * Kolejne spotkanie umówione na środa 1.06 godz. 22:00 na platformie Discord
