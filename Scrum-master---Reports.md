@@ -7,3 +7,8 @@ Co udało się zrobić?
 * Przypilnowanie aby każdy uczestnik stworzył swoją gałąź w projekcie
 
 ## 27.05 - 01.06 (scrum muster - Wiktor Klaszczyk)
+
+Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
+* print_table , clear - Patryk Kamiński 
+* pulpit gry - Antoni Radomiński - Lasek
+* stworzenie na wiki plików ze sprawozdaniami dla każdego
