@@ -1,1 +1,2 @@
-27.05
+# 29.05
+Dopracowanie szkieletu klasy Game
