@@ -25,3 +25,11 @@ Przydzielenie zadań na weekend:
 Ustalenia:
 * Scrum master na okres: 27.05-01.06 - Wiktor Klaszczyk
 * Kolejne spotkanie umówione na poniedziałek 30.05 godz. 20:00 na platformie Discord
+
+## **Spotkanie 30.05 , 20:00 - Discord**
+
+Przydzielenie zadań na weekend:
+* 
+
+Ustalenia:
+* Kolejne spotkanie umówione na środa 1.06 godz. 22:00 na platformie Discord
