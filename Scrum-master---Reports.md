@@ -12,3 +12,5 @@ Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
 * print_table , clear - Patryk Kamiński 
 * pulpit gry - Antoni Radomiński - Lasek
 * stworzenie na wiki plików ze sprawozdaniami dla każdego
+
+## 01.06 - 06.06 (scrum muster - Patryk Jaworski)
