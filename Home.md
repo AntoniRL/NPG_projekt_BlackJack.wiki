@@ -31,6 +31,7 @@ Ustalenia:
 Przydzielenie zadań:
 * Pulpit zakończenia gry - Antoni Radomiński-Lasek
 * złożenie stworzonych funkcji w main jako działająca rozgrywka - Wiktor Klaszczyk, Marek Karbowniczyn
+* plik statystyk - Patryk Kamiński
 
 Ustalenia:
 * Kolejne spotkanie umówione na środa 1.06 godz. 22:00 na platformie Discord
