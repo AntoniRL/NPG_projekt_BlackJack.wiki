@@ -1,2 +1,1 @@
-Środa 01.06
-Zaimplementowanie funkcji total.
+* 01.06 - zaimplementowanie funkcji total.
