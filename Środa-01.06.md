@@ -1,0 +1,1 @@
+Zaimplementowanie funkcji total
