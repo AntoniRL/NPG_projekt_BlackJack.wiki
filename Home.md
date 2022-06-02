@@ -35,3 +35,11 @@ Przydzielenie zadań:
 
 Ustalenia:
 * Kolejne spotkanie umówione na środa 1.06 godz. 22:00 na platformie Discord
+
+## **Spotkanie 01.06 , 22:00 - Discord**
+
+Rozwiązanie bierzących problemów z przesyłaniem plików do repozytorium. 
+
+Ustalenia:
+* Scrum master na okres: 1.06-06.06 - Patryk Jaworski
+* Kolejne spotkanie umówione na środa 2.06
