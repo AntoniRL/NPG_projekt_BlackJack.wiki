@@ -16,5 +16,5 @@ Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
 ## 01.06 - 09.06 (scrum muster - Patryk Jaworski)
 Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
 * total , hit - Patryk Jaworski 
-* naprawienie błędów w print_table, poprawa metody score, 
+* main, naprawienie błędów w print_table, poprawa metody score, main, 
 
