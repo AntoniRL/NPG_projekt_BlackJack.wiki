@@ -41,7 +41,8 @@ Ustalenia:
 Rozwiązanie bieżących problemów z przesyłaniem plików do repozytorium. 
 
 Ustalenia:
-* Kolejne spotkanie umówione na środa 2.06
+* Scrum master na okres: 1.05-09.06 - Wiktor Klaszczyk
+* Kolejne spotkanie(przegląd i retrospektywa sprintu) umówione na środa 2.06
 
 ## **Przegląd i retrospektywa sprintu 2.06 , 11:00 - zajęcia na uczelni **
 
