@@ -47,7 +47,7 @@ Ustalenia:
 ## **Przegląd i retrospektywa sprintu 2.06 , 11:00 - zajęcia na uczelni**
 
 Ustalenia:
-* Kolejne spotkanie umówione na środa 9.06 godz. 12:00 na platformie Discord
+* Kolejne spotkanie umówione na środa 9.06 godz. 13:00 na platformie Discord
 
 ## Spotkanie 09.06 , 13:00 - Discord
 
