@@ -41,7 +41,7 @@ Ustalenia:
 Rozwiązanie bieżących problemów z przesyłaniem plików do repozytorium. 
 
 Ustalenia:
-* Scrum master na okres: 1.05-09.06 - Patryk Jaworski
+* Scrum master na okres: 1.06 - 09.06 - Patryk Jaworski
 * Kolejne spotkanie(przegląd i retrospektywa sprintu) umówione na środa 2.06, godz. 11:00
 
 ## **Przegląd i retrospektywa sprintu 2.06 , 11:00 - zajęcia na uczelni**
@@ -54,5 +54,5 @@ Ustalenia:
 Sporządzenie backlogu oraz sprintu realizowanego produktu.
 
 Ustalenia:
-* Scrum master na okres: 09.06-12.06 - Marek Karbowniczyn
+* Scrum master na okres: 09.06 - 12.06 - Marek Karbowniczyn
 * Następne spotkanie umówione na niedzielę 12.06
