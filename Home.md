@@ -43,7 +43,7 @@ Rozwiązanie bieżących problemów z przesyłaniem plików do repozytorium.
 Ustalenia:
 * Kolejne spotkanie umówione na środa 2.06
 
-## **Spotkanie 2.06 , 11:00 - zajęcia **
+## **Przegląd i retrospektywa sprintu 2.06 , 11:00 - zajęcia na uczelni **
 
 Ustalenia:
 * Kolejne spotkanie umówione na środa 9.06 godz. 22:00 na platformie Discord
