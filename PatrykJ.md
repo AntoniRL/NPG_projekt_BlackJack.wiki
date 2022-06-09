@@ -4,5 +4,7 @@
 ### Wtorek 07.06
 * Zaimplementowanie funkcji 'hit'
 * Usunięcie niepotrzebnej deklaracji funkcji 'hit'
-### Wtorek 07.06
+### Środa 08.06
 * Przeniesienie funkcji hit z klasy 'player' do klasy 'game'.
+### Czwartek 09.06
+* Dodanie komentarzy do funkcji 'total'.
