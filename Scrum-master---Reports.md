@@ -13,4 +13,7 @@ Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
 * pulpit gry - Antoni Radomiński - Lasek
 * stworzenie na wiki plików ze sprawozdaniami dla każdego
 
-## 01.06 - 06.06 (scrum muster - Patryk Jaworski)
+## 01.06 - 09.06 (scrum muster - Patryk Jaworski)
+Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
+* total , hit - Patryk Jaworski 
+
