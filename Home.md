@@ -49,7 +49,7 @@ Ustalenia:
 Ustalenia:
 * Kolejne spotkanie umówione na środa 9.06 godz. 12:00 na platformie Discord
 
-# Spotkanie 09.06 , 13:00 - Discord
+## Spotkanie 09.06 , 13:00 - Discord
 
 Sporządzenie backlogu oraz sprintu realizowanego produktu.
 
