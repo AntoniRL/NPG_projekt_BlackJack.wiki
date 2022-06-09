@@ -1,5 +1,7 @@
-# 09.06 - 12.06 (scrum muster - Marek Karbowniczyn)
-Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
+# Spotkanie 06.06 , 13:00 - Discord
 
-* Sporządzenie backlogu produktu - Antoni Radomiński - Lasek
-* Rozpoczęcie sprintu -  Wiktor Klaszczyk
+Sporządzenie backlogu oraz sprintu realizowanego produktu.
+
+Ustalenia:
+* Scrum master na okres: 06.06-10.06 - Marek Karbowniczyn
+* Następne spotkanie umówione na niedzielę 12.06
