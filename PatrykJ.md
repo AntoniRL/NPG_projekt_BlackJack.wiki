@@ -8,3 +8,5 @@
 * Przeniesienie funkcji hit z klasy 'player' do klasy 'game'.
 ### Czwartek 09.06
 * Dodanie komentarzy do funkcji 'total'.
+### Czwartek 11.06
+* Dodanie komentarzy do funkcji 'hit'.
