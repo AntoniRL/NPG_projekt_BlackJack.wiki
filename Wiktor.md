@@ -16,4 +16,6 @@
 * Użycie metody hit w main
 ### Sobota 11.06
 * Warunek sprawdzający ile zostało kart na stosie
+### Niedziela 12.06
+* Sprawdzenie działania całości kodu i poprawa błędów
 
