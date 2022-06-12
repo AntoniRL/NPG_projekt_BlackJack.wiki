@@ -12,5 +12,8 @@
 * Zmiana listy dealer_cards na obiekt dealer klasy Player (Przydatne metody add_card,total)
 * Poprawa logiki metody print_table - wyświeta "[?]" jako drugą karte krupiera ,po zakończeniu tury ujawnia ją
 * Ciąg dalszy main
-### 
+### Czwartek 09.06
+* Użycie metody hit w main
+### Sobota 11.06
+* Warunek sprawdzający ile zostało kart na stosie
 
