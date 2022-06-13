@@ -24,5 +24,11 @@ Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
 
 * Sporządzenie backlogu produktu - Antoni Radomiński - Lasek
 * Rozpoczęcie sprintu -  Wiktor Klaszczyk
+* save, open_save - Patryk Kamiński
 
 
+## 12.06 - 14.06 (scrum muster - Patryk Kamiński)
+Sprawdzenie i zaakceptowanie zakończenia poniższych zadań:
+
+* Sprawdzenie działania całości kodu i poprawa błędów - Wiktor Klaszczyk
+* end_pulpit(), dodanie sprawdzenia czy wiek jest większy od zera, poprawa wyświetlania o wygranej i przegranej, pull requests na maina wszytskiego - Antoni Radomiński - Lasek
