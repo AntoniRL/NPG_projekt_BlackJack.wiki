@@ -6,3 +6,5 @@
 * Napisanie funkcji end_pulpit()
 * Poprawa wyświetlania o wygranej i przegranej (na czerwono i na zielono)
 * Pull requests na maina wszytskiego
+### Poniedziałek 13.06
+* Dodanie sprawdzenia czy wiek jest większy od zera
